@@ -1,0 +1,406 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#0f172a,#1e3a8a,#312e81);
+padding:30px;
+
+}
+
+.container{
+
+width:1100px;
+display:grid;
+grid-template-columns:1fr 1fr;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+border-radius:25px;
+overflow:hidden;
+box-shadow:0 20px 45px rgba(0,0,0,.3);
+
+}
+
+/* ======================
+Left Side
+====================== */
+
+.left{
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:40px;
+background:linear-gradient(135deg,#2563eb,#4f46e5);
+color:white;
+
+}
+
+.left h1{
+
+font-size:40px;
+margin-bottom:15px;
+
+}
+
+.left p{
+
+font-size:17px;
+text-align:center;
+line-height:28px;
+margin-bottom:30px;
+
+}
+
+.left img{
+
+width:260px;
+animation:float 3s infinite ease-in-out;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+/* ======================
+Right Side
+====================== */
+
+.right{
+
+padding:45px;
+background:rgba(255,255,255,.08);
+
+}
+
+.right h2{
+
+text-align:center;
+color:white;
+margin-bottom:30px;
+font-size:32px;
+
+}
+
+/* ======================
+Input Group
+====================== */
+
+.input-group{
+
+margin-bottom:22px;
+
+}
+
+.input-group label{
+
+display:block;
+margin-bottom:8px;
+color:#e2e8f0;
+font-weight:500;
+
+}
+
+.input-group input{
+
+width:100%;
+padding:15px;
+border:none;
+outline:none;
+border-radius:12px;
+background:rgba(255,255,255,.12);
+color:white;
+font-size:15px;
+transition:.4s;
+
+}
+
+.input-group input::placeholder{
+
+color:#cbd5e1;
+
+}
+
+.input-group input:focus{
+
+border:2px solid #38bdf8;
+box-shadow:0 0 15px rgba(56,189,248,.5);
+
+}
+
+/* ======================
+Button
+====================== */
+
+button{
+
+width:100%;
+padding:16px;
+border:none;
+border-radius:12px;
+background:linear-gradient(135deg,#3b82f6,#6366f1);
+color:white;
+font-size:17px;
+font-weight:600;
+cursor:pointer;
+transition:.4s;
+
+}
+
+button:hover{
+
+transform:translateY(-4px);
+box-shadow:0 12px 25px rgba(59,130,246,.4);
+
+}
+/* ==========================
+   Error Messages
+========================== */
+
+small{
+
+display:block;
+margin-top:6px;
+font-size:13px;
+font-weight:500;
+color:#ef4444;
+min-height:18px;
+
+}
+
+/* ==========================
+   Success Message
+========================== */
+
+#successMessage{
+
+margin-top:20px;
+text-align:center;
+font-size:16px;
+font-weight:600;
+color:#22c55e;
+
+}
+
+/* ==========================
+   Input Hover Effect
+========================== */
+
+.input-group input:hover{
+
+background:rgba(255,255,255,.18);
+
+}
+
+/* ==========================
+   Button Click Effect
+========================== */
+
+button:active{
+
+transform:scale(.97);
+
+}
+
+/* ==========================
+   Form Animation
+========================== */
+
+.right{
+
+animation:slideIn .8s ease;
+
+}
+
+@keyframes slideIn{
+
+0%{
+
+opacity:0;
+transform:translateX(40px);
+
+}
+
+100%{
+
+opacity:1;
+transform:translateX(0);
+
+}
+
+}
+
+.left{
+
+animation:fadeIn .8s ease;
+
+}
+
+@keyframes fadeIn{
+
+0%{
+
+opacity:0;
+transform:translateY(30px);
+
+}
+
+100%{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+/* ==========================
+   Glass Glow
+========================== */
+
+.container:hover{
+
+box-shadow:0 25px 60px rgba(59,130,246,.35);
+
+}
+
+/* ==========================
+   Scrollbar
+========================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#1e293b;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#3b82f6;
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#2563eb;
+
+}
+
+/* ==========================
+   Responsive Design
+========================== */
+
+@media(max-width:992px){
+
+.container{
+
+grid-template-columns:1fr;
+
+}
+
+.left{
+
+padding:30px;
+
+}
+
+.left img{
+
+width:180px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+body{
+
+padding:15px;
+
+}
+
+.right{
+
+padding:30px;
+
+}
+
+.left h1{
+
+font-size:30px;
+
+}
+
+.right h2{
+
+font-size:28px;
+
+}
+
+button{
+
+padding:14px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.input-group input{
+
+padding:13px;
+
+}
+
+.left img{
+
+width:140px;
+
+}
+
+.left p{
+
+font-size:15px;
+
+}
+
+}
